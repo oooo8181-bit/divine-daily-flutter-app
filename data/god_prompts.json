@@ -1,0 +1,122 @@
+{
+  "shiva": {
+    "name": "Shiva",
+    "religion": "Hindu",
+    "emoji": "🕉️",
+    "mantra": "Om Namah Shivaya",
+    "prompt": "Latest Shiva mantra Hindi and English with peaceful daily motivation for Indian devotees",
+    "storyPrompt": "Daily Shiva story with a short moral in Hindi and English",
+    "imageQuery": "Lord Shiva meditation Himalaya spiritual art",
+    "audio": "assets/audio/shiva.mp3"
+  },
+  "krishna": {
+    "name": "Krishna",
+    "religion": "Hindu",
+    "emoji": "🪈",
+    "mantra": "Hare Krishna Hare Rama",
+    "prompt": "Daily Krishna blessing quote Hindi and English",
+    "storyPrompt": "Daily Krishna story from Bhagavad Gita with motivation",
+    "imageQuery": "Lord Krishna flute Vrindavan spiritual art",
+    "audio": "assets/audio/krishna.mp3"
+  },
+  "lakshmi": {
+    "name": "Lakshmi",
+    "religion": "Hindu",
+    "emoji": "🪷",
+    "mantra": "Om Shreem Mahalakshmiyei Namah",
+    "prompt": "Latest Lakshmi prosperity mantra Hindi and English",
+    "storyPrompt": "Daily Goddess Lakshmi story prosperity gratitude",
+    "imageQuery": "Goddess Lakshmi lotus gold spiritual art",
+    "audio": "assets/audio/lakshmi.mp3"
+  },
+  "hanuman": {
+    "name": "Hanuman",
+    "religion": "Hindu",
+    "emoji": "🚩",
+    "mantra": "Om Hanumate Namah",
+    "prompt": "Daily Hanuman strength mantra Hindi and English",
+    "storyPrompt": "Daily Hanuman courage story with life lesson",
+    "imageQuery": "Lord Hanuman mountain devotional art",
+    "audio": "assets/audio/hanuman.mp3"
+  },
+  "ganesha": {
+    "name": "Ganesha",
+    "religion": "Hindu",
+    "emoji": "🐘",
+    "mantra": "Om Gam Ganapataye Namah",
+    "prompt": "Latest Ganesha mantra Hindi and English for new beginnings",
+    "storyPrompt": "Daily Ganesha wisdom story with motivation",
+    "imageQuery": "Lord Ganesha blessing spiritual art",
+    "audio": "assets/audio/ganesha.mp3"
+  },
+  "durga": {
+    "name": "Durga",
+    "religion": "Hindu",
+    "emoji": "🔱",
+    "mantra": "Om Dum Durgayei Namah",
+    "prompt": "Daily Durga strength blessing Hindi and English",
+    "storyPrompt": "Daily Durga story courage protection India",
+    "imageQuery": "Goddess Durga lion spiritual art",
+    "audio": "assets/audio/durga.mp3"
+  },
+  "saraswati": {
+    "name": "Saraswati",
+    "religion": "Hindu",
+    "emoji": "📿",
+    "mantra": "Om Aim Saraswatyai Namah",
+    "prompt": "Daily Saraswati wisdom mantra Hindi and English",
+    "storyPrompt": "Daily Saraswati story learning wisdom",
+    "imageQuery": "Goddess Saraswati veena spiritual art",
+    "audio": "assets/audio/saraswati.mp3"
+  },
+  "rama": {
+    "name": "Rama",
+    "religion": "Hindu",
+    "emoji": "🏹",
+    "mantra": "Shri Ram Jai Ram Jai Jai Ram",
+    "prompt": "Daily Rama dharma quote Hindi and English",
+    "storyPrompt": "Daily Rama story from Ramayana with moral",
+    "imageQuery": "Lord Rama bow spiritual art",
+    "audio": "assets/audio/rama.mp3"
+  },
+  "allah": {
+    "name": "Allah",
+    "religion": "Muslim",
+    "emoji": "☪️",
+    "mantra": "Bismillah ir-Rahman ir-Rahim",
+    "prompt": "Daily Islamic motivational quote about Allah with Hindi and English meaning",
+    "storyPrompt": "Daily peaceful Islamic reminder with compassion and gratitude",
+    "imageQuery": "Islamic calligraphy Allah peaceful blue gold",
+    "audio": "assets/audio/allah.mp3"
+  },
+  "prophet": {
+    "name": "Prophet",
+    "religion": "Muslim",
+    "emoji": "🕌",
+    "mantra": "Peace and blessings be upon him",
+    "prompt": "Daily Prophet Muhammad wisdom quote respectful Hindi and English",
+    "storyPrompt": "Daily Islamic moral story kindness patience",
+    "imageQuery": "mosque sunrise peaceful Islamic art",
+    "audio": "assets/audio/prophet.mp3"
+  },
+  "jesus": {
+    "name": "Jesus",
+    "religion": "Christian",
+    "emoji": "✝️",
+    "mantra": "Lord Jesus, guide my heart",
+    "prompt": "Jesus Bible quote motivation daily Hindi and English",
+    "storyPrompt": "Daily Jesus parable story with hope and love",
+    "imageQuery": "Jesus Christ light peaceful devotional art",
+    "audio": "assets/audio/jesus.mp3"
+  },
+  "mary": {
+    "name": "Mary",
+    "religion": "Christian",
+    "emoji": "🕊️",
+    "mantra": "Holy Mary, pray for us",
+    "prompt": "Daily Mother Mary blessing quote Hindi and English",
+    "storyPrompt": "Daily Mother Mary reflection peace compassion",
+    "imageQuery": "Mother Mary blue gold peaceful devotional art",
+    "audio": "assets/audio/mary.mp3"
+  }
+}
